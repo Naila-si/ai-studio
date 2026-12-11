@@ -1,8 +1,12 @@
-@"
-ComfyUI/
+# Abaikan semua model AI dan output gambar di ComfyUI
+ComfyUI/models/
+ComfyUI/output/
+ComfyUI/input/
+ComfyUI/temp/
+
+# Abaikan folder dependensi berat lainnya
 **/node_modules/
 **/venv/
 **/.venv/
 **/__pycache__/
 .env
-"@ | Out-File -FilePath .gitignore -Encoding utf8
